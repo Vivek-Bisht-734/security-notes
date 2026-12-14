@@ -2,5 +2,5 @@
 
 
 
-\- \[Lab charter](lab-charter.md)
+\- \[Lab Charter](./labs/lab-charter.md)
 
